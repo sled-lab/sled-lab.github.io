@@ -1,32 +1,47 @@
-# Four Tailwind hue families only; each appears once as 700/50 and once as 300/950.
-"Next":
-  color: "oklch(82.8% 0.111 230.318)" # sky-300
-  text: "oklch(29.3% 0.066 243.157)" # sky-950
+# Ocean palette (Tailwind v4.3 tokens). Two shade bands only:
+#   dark  = 700 bg (slate 600) + 50 text
+#   light = 300 bg + 950 text
+# No 950 backgrounds; neutral-family backgrounds stay at 700 or lighter.
+"Next1":
+  color: "oklch(53.2% 0.157 131.589)" # lime-700
+  text: "oklch(98.6% 0.031 120.757)" # lime-50
+
+"Next2":
+  color: "oklch(83.7% 0.128 66.29)" # orange-300
+  text: "oklch(12.9% 0.042 264.695)" # slate-950
+
+"Robot2":
+  color: "oklch(86.9% 0.022 252.894)" # slate-300
+  text: "oklch(12.9% 0.042 264.695)" # slate-950
+
+"Robot":
+  color: "oklch(86.9% 0.022 252.894)" # slate-300
+  text: "oklch(12.9% 0.042 264.695)" # slate-950
 
 "AI":
-  color: "oklch(51.1% 0.096 186.391)" # teal-700
-  text: "oklch(98.4% 0.014 180.72)" # teal-50
+  color: "oklch(52% 0.105 223.128)" # cyan-700
+  text: "oklch(98.4% 0.019 200.873)" # cyan-50
 
 "Real-time":
-  color: "oklch(80.9% 0.105 251.813)" # blue-300
-  text: "oklch(28.2% 0.091 267.935)" # blue-950
+  color: "oklch(82.8% 0.111 230.318)" # sky-300
+  text: "oklch(12.9% 0.042 264.695)" # slate-950
 
 "System":
-  color: "oklch(50% 0.134 242.749)" # sky-700
-  text: "oklch(97.7% 0.013 236.62)" # sky-50
+  color: "oklch(44.6% 0.043 257.281)" # slate-600
+  text: "oklch(98.4% 0.003 247.858)" # slate-50
 
 "Mobile":
   color: "oklch(85.5% 0.138 181.071)" # teal-300
   text: "oklch(27.7% 0.046 192.524)" # teal-950
 
 "Healthcare":
-  color: "oklch(84.5% 0.143 164.978)" # emerald-300
-  text: "oklch(26.2% 0.051 172.552)" # emerald-950
+  color: "oklch(80.9% 0.105 251.813)" # blue-300
+  text: "oklch(12.9% 0.042 264.695)" # slate-950
 
 "Battery":
   color: "oklch(50.8% 0.118 165.612)" # emerald-700
   text: "oklch(97.9% 0.021 166.113)" # emerald-50
 
 "Security":
-  color: "oklch(48.8% 0.243 264.376)" # blue-700
-  text: "oklch(97% 0.014 254.604)" # blue-50
+  color: "oklch(50% 0.134 242.749)" # sky-700
+  text: "oklch(97.7% 0.013 236.62)" # sky-50
